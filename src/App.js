@@ -1,18 +1,23 @@
 import logo from './logo.svg';
 import './App.css';
-import NavBar from './components/NavBar'
-import 'bootstrap/dist/css/bootstrap.min.css';
-import {Banner} from './components/Banner'
-import { Skills} from './components/Skills';
-import { Projects} from './components/Projects';
+import NavBar from './Components/NavBar';
+import {Banner} from './Components/Banner';
+import {Skills} from './Components/Skills';
+import {Projects} from './Components/Projects';
+import {Contact} from './Components/Contact';
+import {Newsletter} from './Components/Newsletter';
+
 function App() {
   return (
     <div className="App">
       <NavBar />
       <Banner />
       <Skills />
-      <Projects></Projects>
+      <Projects />
+      <Contact />
+      <Newsletter />
     </div>
+    
   );
 }
 
